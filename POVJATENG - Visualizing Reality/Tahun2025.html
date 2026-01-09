@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>POVJATENG - Visualizing Reality</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Ubuntu:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-dark p-0">
+                <a href="index.html" class="navbar-brand">
+                    <a href="index.html" class="navbar-brand"> <img src="img/logo.png" alt="POV Jateng Logo" style="height:45px;"></a>
+                </a>
+                <button type="button" class="navbar-toggler ms-auto me-0" data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html" class="nav-item nav-link">Beranda</a>
+                        <a href="Latarbelakang.html" class="nav-item nav-link">Latar Belakang</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Peta</a>
+                            <div class="dropdown-menu bg-light mt-2">
+                                <a href="Tahun2021.html" class="dropdown-item">Tahun 2021</a>
+                                <a href="Tahun2022.html" class="dropdown-item">Tahun 2022</a>
+                                <a href="Tahun2023.html" class="dropdown-item">Tahun 2023</a>
+                                <a href="Tahun2024.html" class="dropdown-item">Tahun 2024</a>
+                                <a href="Tahun2025.html" class="dropdown-item active">Tahun 2025</a>
+                            </div>
+                        </div>
+                        <a href="Analisis.html" class="nav-item nav-link">Analisis</a>
+                        <a href="Profil.html" class="nav-item nav-link">Profil</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid pt-5 bg-primary hero-header">
+        <div class="container pt-5">
+            <div class="row g-5 pt-5">
+                <div class="col-lg-6 align-self-center text-center text-lg-start mb-lg-5">
+                    <h1 class="display-4 text-white mb-4 animated slideInRight">Peta 2025</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center justify-content-lg-start mb-0">
+                            <li class="breadcrumb-item"><a class="text-white" href="#">Beranda</a></li>
+                            <li class="breadcrumb-item"><a class="text-white" href="#">Halaman</a></li>
+                            <li class="breadcrumb-item text-white active fw-bolder" style="text-shadow: 0px 0px 4px rgba(255, 245, 245, 0.6);" aria-current="page">Peta 2025</li>
+
+                        </ol>
+                    </nav>
+                </div>
+                <div class="col-lg-6 align-self-end text-center text-lg-end">
+                    <img class="img-fluid" src="img/hero-img.png" alt="" style="max-height: 300px;">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Full Screen Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content" style="background: rgba(20, 24, 62, 0.7);">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn btn-square bg-white btn-close" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center justify-content-center">
+                    <div class="input-group" style="max-width: 600px;">
+                        <input type="text" class="form-control bg-transparent border-light p-3"
+                            placeholder="Type search keyword">
+                        <button class="btn btn-light px-4"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Search End -->
+
+    <!-- Service Start -->
+    <div class="container-fluid bg-light mt-5 py-5">
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Kolom Peta 2021 -->
+                <div class="col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="service-item d-flex flex-column justify-content-center text-center rounded shadow-sm" style="padding: 0;">
+                        
+                        <div class="p-3 bg-primary text-white rounded-top">
+                            <h5 class="mb-0">Peta Tahun 2025</h5>
+                        </div>
+
+                        <iframe 
+                            src="maps/peta2024/index.html" 
+                            style="width: 100%; height: 350px; border: none; border-radius: 0 0 10px 10px;">
+                        </iframe>
+
+                    </div>
+                </div>
+
+                <!-- Kolom Analisis 2021 -->
+                <div class="col-md-6 wow fadeIn" data-wow-delay="0.4s">
+                    <div class="analysis-card p-4 rounded-4 shadow-sm bg-white h-100">
+
+                        <div class="btn btn-sm border rounded-pill text-primary px-3 mb-3">
+                            Analisis Tahun 2025
+                        </div>
+
+                        <h2 class="mb-3 fw-bold">Gambaran Perubahan Tingkat Kemiskinan Jawa Tengah Tahun 2025</h2>
+
+                        <p class="text-primary" style="text-align: justify;">
+                            Pada tahun 2025, terjadi perubahan tingkat kemiskinan di berbagai daerah di Jawa Tengah. 
+                            <strong>Kabupaten Brebes, Kebumen, dan Wonosobo</strong> yang sebelumnya berada pada kategori 
+                            <strong>sangat tinggi</strong> (warna merah), mengalami penurunan sehingga masuk ke kategori 
+                            <strong>tinggi</strong> yang ditandai dengan warna oranye pada peta.
+                        </p>
+
+                        <p class="text-primary" style="text-align: justify;">
+                            Selanjutnya, <strong>Kabupaten Sragen</strong> menunjukkan perbaikan dengan perubahan kategori 
+                            dari <strong>tinggi</strong> (warna oranye) menjadi <strong>sedang</strong> (warna kuning). 
+                            Selain itu, <strong>Kabupaten Boyolali dan Karanganyar</strong> mengalami penurunan tingkat 
+                            kemiskinan dari kategori <strong>sedang</strong> (warna kuning) menjadi <strong>rendah</strong> 
+                            yang ditandai dengan warna hijau. Sementara itu, <strong>Kota Tegal, Kota Semarang, dan Kabupaten Kudus</strong> 
+                            yang sebelumnya berada pada kategori <strong>rendah</strong> (warna hijau), mengalami peningkatan 
+                            menjadi kategori <strong>sangat rendah</strong> yang ditandai dengan warna hijau muda. Perubahan ini 
+                            menunjukkan adanya perkembangan positif dalam upaya penurunan tingkat kemiskinan di Jawa Tengah.
+                        </p>
+
+
+
+
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- style tambahan badge -->
+    <style>
+        .bg-danger-soft {
+            background: rgba(220, 53, 69, 0.15);
+        }
+        .bg-success-soft {
+            background: rgba(25, 135, 84, 0.15);
+        }
+    </style>
+
+    <!-- Data Start -->
+    <div class="container py-5">
+        <div class="mx-auto text-center mb-5 p-4 border border-primary rounded-pill" style="max-width: 600px;">
+            <h1 class="mb-0 text-primary fw-bold">Data Tahun 2024</h1>
+        </div>
+        <div class="table-responsive shadow rounded p-3 bg-white">
+            <table id="tabel2021" class="table table-striped table-hover align-middle">
+                <thead class="table-primary">
+                    <tr>
+                        <th>No</th>
+                        <th>Kabupaten/Kota</th>
+                        <th>Jumlah Penduduk Miskin</th>
+                        <th>Persentase Penduduk Miskin (%)</th>
+                        <th>TPT (%)</th>
+                        <th>IPM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Cilacap</td><td>164.22</td><td>9.41</td><td>7.4</td><td>-</td></tr>
+                    <tr><td>2</td><td>Banyumas</td><td>194.87</td><td>11.15</td><td>6.26</td><td>-</td></tr>
+                    <tr><td>3</td><td>Purbalingga</td><td>121.8</td><td>12.55</td><td>4.83</td><td>-</td></tr>
+                    <tr><td>4</td><td>Banjarnegara</td><td>124.66</td><td>13.28</td><td>5.39</td><td>-</td></tr>
+                    <tr><td>5</td><td>Kebumen</td><td>162.54</td><td>13.58</td><td>4.95</td><td>-</td></tr>
+                    <tr><td>6</td><td>Purworejo</td><td>72.18</td><td>10.06</td><td>3.72</td><td>-</td></tr>
+                    <tr><td>7</td><td>Wonosobo</td><td>106.29</td><td>13.34</td><td>3.99</td><td>-</td></tr>
+                    <tr><td>8</td><td>Magelang</td><td>132.21</td><td>9.9</td><td>3.52</td><td>-</td></tr>
+                    <tr><td>9</td><td>Boyolali</td><td>86.97</td><td>8.71</td><td>2.97</td><td>-</td></tr>
+                    <tr><td>10</td><td>Klaten</td><td>129.68</td><td>11</td><td>3.88</td><td>-</td></tr>
+                    <tr><td>11</td><td>Sukoharjo</td><td>62.66</td><td>6.83</td><td>4.32</td><td>-</td></tr>
+                    <tr><td>12</td><td>Wonogiri</td><td>91.9</td><td>9.59</td><td>2.16</td><td>-</td></tr>
+                    <tr><td>13</td><td>Karanganyar</td><td>77.66</td><td>8.48</td><td>3.26</td><td>-</td></tr>
+                    <tr><td>14</td><td>Sragen</td><td>100.08</td><td>11.22</td><td>3.49</td><td>-</td></tr>
+                    <tr><td>15</td><td>Grobogan</td><td>148.1</td><td>10.63</td><td>3.12</td><td>-</td></tr>
+                    <tr><td>16</td><td>Blora</td><td>92.01</td><td>10.58</td><td>3.61</td><td>-</td></tr>
+                    <tr><td>17</td><td>Rembang</td><td>85.32</td><td>13.01</td><td>2.9</td><td>-</td></tr>
+                    <tr><td>18</td><td>Pati</td><td>105.27</td><td>8.24</td><td>3.71</td><td>-</td></tr>
+                    <tr><td>19</td><td>Kudus</td><td>60.37</td><td>6.59</td><td>3.23</td><td>-</td></tr>
+                    <tr><td>20</td><td>Jepara</td><td>77.67</td><td>5.79</td><td>3.3</td><td>-</td></tr>
+                    <tr><td>21</td><td>Demak</td><td>131.47</td><td>10.87</td><td>4.58</td><td>-</td></tr>
+                    <tr><td>22</td><td>Semarang</td><td>70.29</td><td>6.3</td><td>3.63</td><td>-</td></tr>
+                    <tr><td>23</td><td>Temanggung</td><td>62.05</td><td>7.78</td><td>2.31</td><td>-</td></tr>
+                    <tr><td>24</td><td>Kendal</td><td>83.73</td><td>8.4</td><td>4.6</td><td>-</td></tr>
+                    <tr><td>25</td><td>Batang</td><td>61.75</td><td>7.79</td><td>5.07</td><td>-</td></tr>
+                    <tr><td>26</td><td>Pekalongan</td><td>73.8</td><td>8.05</td><td>3.24</td><td>-</td></tr>
+                    <tr><td>27</td><td>Pemalang</td><td>173.38</td><td>13.32</td><td>6.61</td><td>-</td></tr>
+                    <tr><td>28</td><td>Tegal</td><td>88.7</td><td>6.16</td><td>7.61</td><td>-</td></tr>
+                    <tr><td>29</td><td>Brebes</td><td>257.29</td><td>14.15</td><td>8.07</td><td>-</td></tr>
+                    <tr><td>30</td><td>Kota Magelang</td><td>6.93</td><td>5.68</td><td>4.31</td><td>-</td></tr>
+                    <tr><td>31</td><td>Kota Surakarta</td><td>40.08</td><td>7.69</td><td>4.5</td><td>-</td></tr>
+                    <tr><td>32</td><td>Kota Salatiga</td><td>8.66</td><td>4.2</td><td>3.67</td><td>-</td></tr>
+                    <tr><td>33</td><td>Kota Semarang</td><td>74.36</td><td>3.8</td><td>5.65</td><td>-</td></tr>
+                    <tr><td>34</td><td>Kota Pekalongan</td><td>19.49</td><td>6.14</td><td>4.83</td><td>-</td></tr>
+                    <tr><td>35</td><td>Kota Tegal</td><td>18.27</td><td>7.28</td><td>5.82</td><td>-</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- Data End -->
+
+    <!-- Grafik Batang Tahun 2024 -->
+    <div class="container py-5">
+        <div class="mx-auto text-center mb-4 p-3 border-bottom border-3 border-primary" style="max-width: 750px;">
+            <h2 class="fw-bold text-primary mb-0">
+                Grafik Persentase Tahun 2025
+            </h2>
+            <p class="text-muted mb-0">Kabupaten/Kota di Jawa Tengah</p>
+        </div>
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <canvas id="grafikKemiskinan2024" height="140"></canvas>
+
+                <!-- Legenda Warna -->
+                <div class="d-flex flex-wrap justify-content-center gap-3 mt-4 small">
+                    <span><span style="background:#9be3a1;width:15px;height:15px;display:inline-block;"></span> Sangat Rendah</span>
+                    <span><span style="background:#198754;width:15px;height:15px;display:inline-block;"></span> Rendah</span>
+                    <span><span style="background:#ffc107;width:15px;height:15px;display:inline-block;"></span> Sedang</span>
+                    <span><span style="background:#fd7e14;width:15px;height:15px;display:inline-block;"></span> Tinggi</span>
+                    <span><span style="background:#dc3545;width:15px;height:15px;display:inline-block;"></span> Sangat Tinggi</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white-50 footer pt-5">
+        <div class="container py-5">
+            <div class="row g-5">
+            <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
+                <a href="index.html" class="navbar-brand d-inline-block mb-3">
+                    <img src="img/Logo2.png" alt="POV Jateng Logo" style="height:60px;">
+                </a>
+                <p class="mb-0">
+                    Website ini menyajikan visualisasi data kemiskinan Jawa Tengah secara informatif dan mudah dipahami, 
+                    berdasarkan data resmi dari BPS.
+                </p>
+            </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
+                    <h5 class="text-white mb-4">Hubungi Kami</h5>
+                    <p><i class="fa fa-map-marker-alt me-3"></i>Semarang, Jawa Tengah</p>
+                    <p><i class="fa fa-phone-alt me-3"></i>+62 889-8301-3841</p>
+                    <p><i class="fa fa-envelope me-3"></i>adamalfareza72@gmail.com</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
+                    <h5 class="text-white mb-4">Link Populer</h5>
+                    <a class="btn btn-link" href="index.html">Beranda</a>
+                    <a class="btn btn-link" href="Latarbelakang.html">Latar Belakang</a>
+                    <a class="btn btn-link" href="Tahun2021.html">Peta</a>
+                    <a class="btn btn-link" href="Analisis.html">Analisis</a>
+                    <a class="btn btn-link" href="Profil.html">Profil</a>
+                </div>
+            </div>
+        </div>
+        <div class="container wow fadeIn" data-wow-delay="0.1s">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">POVJATENG - Visualizing Reality</a>, All Right Reserved. 
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="">Home</a>
+                            <a href="">Cookies</a>
+                            <a href="">Help</a>
+                            <a href="">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top pt-2"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css">
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+    const label2024 = [
+    "Cilacap","Banyumas","Purbalingga","Banjarnegara","Kebumen","Purworejo",
+    "Wonosobo","Magelang","Boyolali","Klaten","Sukoharjo","Wonogiri",
+    "Karanganyar","Sragen","Grobogan","Blora","Rembang","Pati","Kudus",
+    "Jepara","Demak","Semarang","Temanggung","Kendal","Batang","Pekalongan",
+    "Pemalang","Tegal","Brebes","Kota Magelang","Kota Surakarta",
+    "Kota Salatiga","Kota Semarang","Kota Pekalongan","Kota Tegal"
+    ];
+
+    const data2024 = [
+    9.41,11.15,12.55,13.28,13.58,10.06,13.34,9.9,8.71,11,
+    6.83,9.59,8.48,11.22,10.63,10.58,13.01,8.24,6.59,5.79,
+    10.87,6.3,7.78,8.4,7.79,8.05,13.32,6.16,14.15,5.68,
+    7.69,4.2,3.8,6.14,7.28
+    ];
+
+    // Warna 5 Kategori (sesuai peta)
+    const warna2024 = data2024.map(v => {
+    if (v >= 15) return '#dc3545';       // Sangat Tinggi
+    if (v >= 12.2) return '#fd7e14';     // Tinggi
+    if (v >= 9.4) return '#ffc107';      // Sedang
+    if (v >= 6.6) return '#198754';      // Rendah
+    return '#9be3a1';                    // Sangat Rendah
+    });
+
+    new Chart(document.getElementById('grafikKemiskinan2024'), {
+    type: 'bar',
+    data: {
+        labels: label2024,
+        datasets: [{
+        label: 'Persentase Penduduk Miskin (%)',
+        data: data2024,
+        backgroundColor: warna2024,
+        borderRadius: 6
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: {
+        legend: { display: false },
+        tooltip: {
+            callbacks: {
+            label: ctx => ctx.raw + '%'
+            }
+        }
+        },
+        scales: {
+        x: {
+            ticks: {
+            maxRotation: 90,
+            minRotation: 60
+            }
+        },
+        y: {
+            beginAtZero: true,
+            title: {
+            display: true,
+            text: 'Persentase (%)'
+            }
+        }
+        }
+    }
+    });
+    </script>
+
+
+
+    <script>
+    $(document).ready(function() {
+        $('#tabel2021').DataTable({
+            pageLength: 10,
+            lengthMenu: [5, 10, 25, 35],
+            ordering: true,
+            searching: true,
+            responsive: true
+        });
+    });
+    </script>
+
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
